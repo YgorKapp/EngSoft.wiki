@@ -1,10 +1,51 @@
-UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ -
-UNOCHAPECÓ
-ESCOLA POLITÉCNICA
+# UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
+## ESCOLA POLITÉCNICA
 
+Título:
+### Processo de faturamento de um pedido.
 
-Processo de faturamento de um pedido
+Ygor Finger Kappaun.
+### Unochapecó | 04/10/2023
 
-Unochapecó | 04/10/2023
+## 1. Introdução
+### 1.1 Resumo do Projeto (Descrição textual)
+O projeto é sobre os processos de faturamento de um pedido em uma expedição que armazena peças de roupas, isso é, dês de que o mesmo é impresso até o momento em que é embarcado no caminhão da transportadora.
+### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
+O mesmo vai precisar ter um banco de dados para guardar as informações dos clientes, informações do estoque, etc...
+### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
+Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
+### 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
+###################
+### 1.5 Perspectiva do produto
+### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+Front-end: O site onde os clientes/empresas poderão fazer os pedidos será feito usando HTML, CSS e JavaScript e que estará integrado junto ao banco de dados da empresa para que quando o cliente faça o pedido o mesmo já deixa reservado as peças dentro do sistema.
 
-Introdução(a fazer)
+Back-end: O Back-end da empresa será com Oracle Database.
+### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+###################
+### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
+Procedimento geral:
+
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
+
+Formas de pagamento:
+
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f47b8df3-5268-47e2-8d0e-592265d90a4f)
+
+### 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
+* Pessoa que cuida dos pedidos: Essa pessoa vai ficar encarregada de cuidar da impressão dos pedidos depois que os mesmos são feitos pelo site e também de emitir as notas fiscais.
+* Auxiliar: O mesmo fica encarregado de cuidar dos faturadores, do estoque e da distribuição dos pedidos.
+* Faturados: Depois de impresso o pedido é levado para o faturador, o mesmo vai montar as caixas pegar as peças que o pedido pede e depois tirar a etiqueta do mesmo, essa etiqueta vai ficar vinculada ao pedido.
+* Scanner: Essa pessoa é responsável por fazer a conferência do pedido para ver se o mesmo esta correto.
+* Fechador: Essa pessoa fica encarregada de pegar essas caixas do pedido e fecha-las, assim preparando as mesmas para serem embarcadas no caminhão. Ele também ajuda na organização dessas caixas, deixando as mesmas separadas para a respectiva transportadora.
+## 2 Requisitos específicos
+## 2.1 Interfaces externas
+### 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
+* Entradas: As roupas chegarão prontas da produção em forma de OPs, 
+* Saídas: As mesmas vão sair somente quando for feito pedidos.
+* Controle: Para o controle do estoque o auxiliar vai cuidar de contar e deixar o mesmo em dia. Também vai existir relatórios de entrada entrada de itens, saída, lucros, despesas, etc...
+### 2.2 Requisitos funcionais
+### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+![Untitled](https://github.com/YgorKapp/EngSoft/assets/147007735/d499d332-04bd-4325-b7c0-5907f4e91fe6)
+
