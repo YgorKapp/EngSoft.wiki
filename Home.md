@@ -9,9 +9,13 @@ Ygor Finger Kappaun.
 
 ## 1. Introdução
 ### 1.1 Resumo do Projeto (Descrição textual)
-O projeto é sobre os processos de faturamento de um pedido em uma expedição que armazena peças de roupas, isso é, dês de que o mesmo é impresso até o momento em que é embarcado no caminhão da transportadora.
+Visão geral:
+* Criar um sistema que auxilie no faturamento de pedidos.
+
+Clientes:
+* Os clientes serão pessoas físicas ou lojas que queiram comprar as roupas para revender.
 ### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-O mesmo vai precisar ter um banco de dados para guardar as informações dos clientes, informações do estoque, etc...
+O mesmo vai precisar ter um banco de dados para guardar as informações dos clientes, informações do estoque, etc... E um site por onde será feito os pedidos.
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
 Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
@@ -25,20 +29,18 @@ Back-end: O Back-end da empresa será com Oracle Database.
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
 ###################
 ### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
-Procedimento geral:
+Funções Básicas do sistema:
 
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
+*R1.1 Cadastro de cliente;
 
-Formas de pagamento:
+*R1.2 Reserva do estoque;
 
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f47b8df3-5268-47e2-8d0e-592265d90a4f)
+*R1.3 Conferência do pedido;
+
+*R1.4 Emissão da nota fiscal.
 
 ### 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-* Pessoa que cuida dos pedidos: Essa pessoa vai ficar encarregada de cuidar da impressão dos pedidos depois que os mesmos são feitos pelo site e também de emitir as notas fiscais.
-* Auxiliar: O mesmo fica encarregado de cuidar dos faturadores, do estoque e da distribuição dos pedidos.
-* Faturados: Depois de impresso o pedido é levado para o faturador, o mesmo vai montar as caixas pegar as peças que o pedido pede e depois tirar a etiqueta do mesmo, essa etiqueta vai ficar vinculada ao pedido.
-* Scanner: Essa pessoa é responsável por fazer a conferência do pedido para ver se o mesmo esta correto.
-* Fechador: Essa pessoa fica encarregada de pegar essas caixas do pedido e fecha-las, assim preparando as mesmas para serem embarcadas no caminhão. Ele também ajuda na organização dessas caixas, deixando as mesmas separadas para a respectiva transportadora.
+Funcionários: Os mesmos terão acesso as telas que ajudarão no dia a dia, telas essas para conferencia de pedidos, controle de estoque, impressão de pedidos, emissão de nota fiscal, etc...
 ## 2 Requisitos específicos
 ## 2.1 Interfaces externas
 ### 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
@@ -47,5 +49,18 @@ Formas de pagamento:
 * Controle: Para o controle do estoque o auxiliar vai cuidar de contar e deixar o mesmo em dia. Também vai existir relatórios de entrada entrada de itens, saída, lucros, despesas, etc...
 ### 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+O processo inicia no momento que o cliente faz o pedido, nisso a pessoa responsável pelos menos imprime e leva até o líde, o líder separa os pedidos para os faturadores onde os mesmos pegam as peças necessárias e levam até os scanners que irão fazer a conferência do pedidos, após isso será emitido nota fiscal dos pedidos e as caixas fechadas e após isso carregando as mesmas no caminhão da transportadora.
+
 ![Untitled](https://github.com/YgorKapp/EngSoft/assets/147007735/d499d332-04bd-4325-b7c0-5907f4e91fe6)
+
+### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
+##################
+### 2.2.2.1 Caso de uso expandido "Consultar acervo":
+Procedimento geral:
+
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
+
+Formas de pagamento:
+
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f47b8df3-5268-47e2-8d0e-592265d90a4f)
 
