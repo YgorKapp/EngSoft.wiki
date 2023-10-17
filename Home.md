@@ -13,9 +13,14 @@ Visão geral:
 * Criar um sistema que auxilie no faturamento de pedidos.
 
 Clientes:
-* Os clientes serão pessoas físicas ou lojas que queiram comprar as roupas para revender.
+* Empresas que tem alguma mercadoria online para vender.
+
+Objetivos:
+* Facilitar o processo de faturamento.
+* Melhor controle de estoque.
+* Mais praticidade e agilidade.
 ### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-O mesmo vai precisar ter um banco de dados para guardar as informações dos clientes, informações do estoque, etc... E um site por onde será feito os pedidos.
+O mesmo terá front-end que será por onde as pessoas irão fazer os pedidos. Também contara com um banco de dados onde as informações de estoque, cliente, etc.. Ficarão armazenadas. 
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
 Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
@@ -31,16 +36,19 @@ Back-end: O Back-end da empresa será com Oracle Database.
 ### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
 Funções Básicas do sistema:
 
-*R1.1 Cadastro de cliente;
+* R1.1 Cadastro de cliente;
 
-*R1.2 Reserva do estoque;
+* R1.2 Reserva do estoque;
 
-*R1.3 Conferência do pedido;
+* R1.3 Conferência do pedido;
 
-*R1.4 Emissão da nota fiscal.
+* R1.4 Emissão da nota fiscal.
 
+* R1.4 Controle de estoque.
 ### 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 Funcionários: Os mesmos terão acesso as telas que ajudarão no dia a dia, telas essas para conferencia de pedidos, controle de estoque, impressão de pedidos, emissão de nota fiscal, etc...
+
+Clientes: Os mesmos terão acesso ao site da empresa que será por onde eles poderão comprar o produto e acompanhar o envio.
 ## 2 Requisitos específicos
 ## 2.1 Interfaces externas
 ### 2.1.1 Visão geral (Tipos de interface, relatórios, gráficos, dashboards)
@@ -55,7 +63,7 @@ O processo inicia no momento que o cliente faz o pedido, nisso a pessoa respons�
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 ##################
-### 2.2.2.1 Caso de uso expandido "Consultar acervo":
+### 2.2.2.1 Caso de uso expandido "Faturamento de um pedido":
 Procedimento geral:
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
