@@ -90,7 +90,7 @@ Descrição: Cliente faz o pedido no site onde o pessoa da expedição recebe o 
 
 Tipo: Primário, essencial.
 
-Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8, R1.10
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.1:
