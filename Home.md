@@ -77,12 +77,27 @@ O processo inicia no momento que o cliente faz o pedido, nisso a pessoa respons�
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 ##################
-### 2.2.2.1 Caso de uso expandido "Faturamento de um pedido":
+### 2.2.2.1 Caso de uso expandido "Processo do pedido":
 Procedimento geral:
+
+Caso de Uso: processo do pedido.
+
+Atores: Cliente e Funcionários.
+
+Propósito: Processo que o pedido passa dês de a reserva até a entrega.
+
+Descrição: Cliente faz o pedido no site onde o pessoa da expedição recebe o mesmo, fatura, confere, gera a nota e carrega para a transportadora.
+
+Tipo: Primário, essencial.
+
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8, R1.10
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
 
 Formas de pagamento:
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f47b8df3-5268-47e2-8d0e-592265d90a4f)
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.1:
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/8a326a1b-35bb-410b-a5a3-fda03fb08530)
+
 
