@@ -20,7 +20,9 @@ Objetivos:
 * Melhor controle de estoque.
 * Mais praticidade e agilidade.
 ### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-O mesmo terá front-end que será por onde as pessoas irão fazer os pedidos. Também contara com um banco de dados onde as informações de estoque, cliente, etc.. Ficarão armazenadas. 
+Front-end: O site onde os clientes/empresas poderão fazer os pedidos será feito usando HTML, CSS e JavaScript e que estará integrado junto ao banco de dados da empresa para que quando o cliente faça o pedido o mesmo já deixa reservado as peças dentro do sistema.
+
+Back-end: O Back-end da empresa será com Oracle Database.
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
 Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
@@ -28,9 +30,9 @@ Para os funcionários os mesmos vão ter funções e telas especificas no sistem
 ###################
 ### 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-Front-end: O site onde os clientes/empresas poderão fazer os pedidos será feito usando HTML, CSS e JavaScript e que estará integrado junto ao banco de dados da empresa para que quando o cliente faça o pedido o mesmo já deixa reservado as peças dentro do sistema.
+Web: A WEB será utilizada apenas pelos usuários onde os mesmos irão poder consultar os itens em estoque e fazer os pedidos.
 
-Back-end: O Back-end da empresa será com Oracle Database.
+Funcionários: Os mesmos terão um ERP com telas especificas para cada função e processo necessário. As mesmas serão feitas utilizando Delphi 11.
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
 ###################
 ### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
