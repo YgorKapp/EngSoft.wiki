@@ -1,8 +1,20 @@
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td>
+<img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/BRASAO_UNO_AZUL.png align=right
+width="70"
+height="85"/>
+</td>
+</tr>
+<tr>
+</tbody>
+
+
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 ## ESCOLA POLITÉCNICA
 
 Título:
-### Processo de faturamento de um pedido.
+### Sistema para auxiliar no faturamento de pedidos.
 
 Ygor Finger Kappaun.
 ### Unochapecó | 04/10/2023
@@ -13,7 +25,7 @@ Visão geral:
 * Criar um sistema que auxilie no faturamento de pedidos.
 
 Clientes:
-* Empresas que tem alguma mercadoria online para vender.
+* Empresas que querem ter um melhor controle de estoque e que esteja interessada em vender seus produtos online.
 
 Objetivos:
 * Facilitar o processo de faturamento.
