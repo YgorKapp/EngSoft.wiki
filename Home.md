@@ -34,7 +34,7 @@ Objetivos:
 ### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 Front-end: O site onde os clientes/empresas poderão fazer os pedidos será feito usando HTML, CSS e JavaScript e que estará integrado junto ao banco de dados da empresa para que quando o cliente faça o pedido o mesmo já deixa reservado as peças dentro do sistema.
 
-Back-end: O Back-end da empresa será com Oracle Database.
+Back-end: O Back-end da empresa será usando Oracle Database e SQL.
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
 Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
