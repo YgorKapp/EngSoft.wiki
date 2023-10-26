@@ -78,18 +78,12 @@ O processo inicia no momento que o cliente faz o pedido, nisso a pessoa respons�
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 ##################
 ### 2.2.2.1 Caso de uso expandido "Processo do pedido":
-Procedimento geral:
-
-Caso de Uso: processo do pedido.
-
-Atores: Cliente e Funcionários.
-
-Propósito: Processo que o pedido passa dês de a reserva até a entrega.
-
-Descrição: Cliente faz o pedido no site onde o pessoa da expedição recebe o mesmo, fatura, confere, gera a nota e carrega para a transportadora.
-
-Tipo: Primário, essencial.
-
+Procedimento geral:<br>
+Caso de Uso: processo do pedido.<br>
+Atores: Cliente e Funcionários.<br>
+Propósito: Processo que o pedido passa dês de a reserva até a entrega.<br>
+Descrição: Cliente faz o pedido no site onde o pessoa da expedição recebe o mesmo, fatura, confere, gera a nota e carrega para a transportadora.<br>
+Tipo: Primário, essencial.<br>
 Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
