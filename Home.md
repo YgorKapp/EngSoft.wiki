@@ -83,6 +83,16 @@ Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.1:
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/8a326a1b-35bb-410b-a5a3-fda03fb08530)
 
+[2.2.2.3 Caso de uso expandido "Criação de conta no site":
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/8ac6b934-b4d4-4848-a3bc-3ecb92c7073c)
+
+[2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.3:
+
+[2.2.2.5 Caso de uso expandido "Pagamento do pedido":
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f8e362e8-f6eb-4b32-8a5c-72e4dd268f0b)
+
+[2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.5:
+
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
 ------------------------------------------------------------------------------
