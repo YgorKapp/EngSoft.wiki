@@ -42,26 +42,19 @@ Para os funcionários os mesmos vão ter funções e telas especificas no sistem
 ###################
 ### 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-Web: A WEB será utilizada apenas pelos usuários onde os mesmos irão poder consultar os itens em estoque e fazer os pedidos.
-
+Web: A WEB será utilizada apenas pelos usuários onde os mesmos irão poder consultar os itens em estoque e fazer os pedidos.<br>
 Funcionários: Os mesmos terão um ERP com telas especificas para cada função e processo necessário. As mesmas serão feitas utilizando Delphi 11.
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
 ###################
 ### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
-Funções Básicas do sistema:
-
-* R1.1 Cadastro de cliente;
-
-* R1.2 Reserva do estoque;
-
-* R1.3 Conferência do pedido;
-
-* R1.4 Emissão da nota fiscal.
-
+Funções Básicas do sistema:<br>
+* R1.1 Cadastro de cliente;<br>
+* R1.2 Reserva do estoque;<br>
+* R1.3 Conferência do pedido;<br>
+* R1.4 Emissão da nota fiscal.<br>
 * R1.4 Controle de estoque.
 ### 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-Funcionários: Os mesmos terão acesso as telas que ajudarão no dia a dia, telas essas para conferencia de pedidos, controle de estoque, impressão de pedidos, emissão de nota fiscal, etc...
-
+Funcionários: Os mesmos terão acesso as telas que ajudarão no dia a dia, telas essas para conferencia de pedidos, controle de estoque, impressão de pedidos, emissão de nota fiscal, etc...<br>
 Clientes: Os mesmos terão acesso ao site da empresa que será por onde eles poderão comprar o produto e acompanhar o envio.
 ## 2 Requisitos específicos
 ## 2.1 Interfaces externas
