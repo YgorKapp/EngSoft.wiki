@@ -103,6 +103,7 @@ Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8
 ### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)
 ------------------------------------------------------------------------------
 ## 3 Análise de UCP
+------------------------------------------------------------------------------
 ## Referências:
 ## IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
 ## IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering
