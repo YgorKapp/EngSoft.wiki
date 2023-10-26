@@ -39,13 +39,13 @@ Back-end: O Back-end da empresa será usando Oracle Database e SQL.
 O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
 Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
 ### 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
-###################
+------------------------------------------------------------------------------
 ### 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 Web: A WEB será utilizada apenas pelos usuários onde os mesmos irão poder consultar os itens em estoque e fazer os pedidos.<br>
 Funcionários: Os mesmos terão um ERP com telas especificas para cada função e processo necessário. As mesmas serão feitas utilizando Delphi 11.
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
-###################
+------------------------------------------------------------------------------
 ### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
 Funções Básicas do sistema:<br>
 * R1.1 Cadastro de cliente;<br>
@@ -69,7 +69,7 @@ O processo inicia no momento que o cliente faz o pedido, nisso a pessoa respons�
 ![Untitled](https://github.com/YgorKapp/EngSoft/assets/147007735/d499d332-04bd-4325-b7c0-5907f4e91fe6)
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
-##################
+------------------------------------------------------------------------------
 ### 2.2.2.1 Caso de uso expandido "Processo do pedido":
 Procedimento geral:<br>
 Caso de Uso: processo do pedido.<br>
