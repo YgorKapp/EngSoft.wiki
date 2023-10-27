@@ -103,7 +103,7 @@ Caso de Uso: Pagamento do pedido.<br>
 Atores: Cliente.<br>
 Propósito: Pagar o pedido feito no site da empresa.<br>
 Descrição: O cliente escolhe o que vai comprar e o sistema já compromete o saldo desses itens mas só libera o mesmo para faturamento após o pagamento.<br>
-Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4, R1.5, R1.6
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f8e362e8-f6eb-4b32-8a5c-72e4dd268f0b)
 
