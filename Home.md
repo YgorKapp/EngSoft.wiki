@@ -77,21 +77,38 @@ Atores: Cliente e Funcionários.<br>
 Propósito: Processo que o pedido passa dês de a reserva até a entrega.<br>
 Descrição: Cliente faz o pedido no site onde o pessoa da expedição recebe o mesmo, fatura, confere, gera a nota e carrega para a transportadora.<br>
 Tipo: Primário, essencial.<br>
-Referência (as funções básicas): R1.1, R1.2, R1.3, R1.6, R1.8
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4, R1.5, R1.6, R1.8
 
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7a10fe6d-f64f-4f6c-b315-d6cbe9783dd2)
+
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.1:
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/8a326a1b-35bb-410b-a5a3-fda03fb08530)
 
 ### [2.2.2.3 Caso de uso expandido "Criação de conta no site":
+Procedimento geral:<br>
+Caso de Uso: Criação de conta no site.<br>
+Atores: Cliente.<br>
+Propósito: Criar a conta no site da empresa.<br>
+Descrição: O cliente precisa criar a conta no site para poder fazer os pedidos.<br>
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4
+
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/8ac6b934-b4d4-4848-a3bc-3ecb92c7073c)
 
-### [2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.3:
+### [2.2.2.4 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Criação de conta no site, Item 2.2.2.3:
+![Untitled](https://github.com/YgorKapp/EngSoft/assets/147007735/288911c9-6895-4d7c-8b83-f3370177f7bb)
 
 ### [2.2.2.5 Caso de uso expandido "Pagamento do pedido":
+Procedimento geral:<br>
+Caso de Uso: Pagamento do pedido.<br>
+Atores: Cliente.<br>
+Propósito: Pagar o pedido feito no site da empresa.<br>
+Descrição: O cliente escolhe o que vai comprar e o sistema já compromete o saldo desses itens mas só libera o mesmo para faturamento após o pagamento.<br>
+Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4
+
 ![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f8e362e8-f6eb-4b32-8a5c-72e4dd268f0b)
 
-### [2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Processo do pedido, Item 2.2.2.5:
+### [2.2.2.6 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Pagamento do pedido, Item 2.2.2.5:
+![aaaa](https://github.com/YgorKapp/EngSoft/assets/147007735/476ed3df-d88c-4557-8860-bba16446780f)
 
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
