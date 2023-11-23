@@ -22,8 +22,10 @@ Ygor Finger Kappaun.
 ## 1. Introdução
 ### 1.1 Resumo do Projeto (Descrição textual)
 Visão geral:
-* Criar um sistema que auxilie no faturamento de pedidos.
-
+* O sistema será uma forma de ERP onde o mesmo terá 3 principais funções:<br>
+1. - Controle de estoque: Será possível cadastrar os produtos que você quer vender, seja eles roupas, acessórios, etc.. Os mesmos terão cadastros por código de produto (1 - Calça feminina umbro... 2 - Bermuda masculina.. etc). Esses produtos estarão interligados com o site feito para o seu negocio onde os clientes irão fazer os pedidos e assim reservando, removendo o saldo do item, etc...<br>
+2. - Controle financeiro : O mesmo também estará integrado com a conta bancária onde você recebe os pagamentos feitos pelo site da sua loja, por lá vai ser possível conferir os lucros, gastos, gerar relatórios, etc...<br>
+3. - Site: Será feito um site para o seu negócio onde nele pode ser cadastrado produtos novos, tirar produtos sem estoque, os clientes irão poder se cadastrar (Essas informações do cadastro irão ficar salvas no mesmo banco onde o cadastro dos produtos é feito).<br>
 Clientes:
 * Empresas que querem ter um melhor controle de estoque e que esteja interessada em vender seus produtos online.
 
@@ -32,9 +34,9 @@ Objetivos:
 * Melhor controle de estoque.
 * Mais praticidade e agilidade.
 ### 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-Front-end: O site onde os clientes/empresas poderão fazer os pedidos será feito usando HTML, CSS e JavaScript e que estará integrado junto ao banco de dados da empresa para que quando o cliente faça o pedido o mesmo já deixa reservado as peças dentro do sistema.
-
-Back-end: O Back-end da empresa será usando Oracle Database e SQL.
+Front-end: O site onde os clientes/empresas poderão fazer os pedidos será feito usando HTML, CSS e JavaScript e que estará integrado junto ao banco de dados da empresa para que quando o cliente faça o pedido o mesmo já deixa reservado as peças dentro do sistema.<br>
+Back-end: O Back-end da empresa será usando Oracle Database e SQL com as telas criadas usando Delphi 11.<br>
+Hardware: Para o/os funcionários o mesmo ira apenas precisar ter um computador com acesso a internet para que possa estar entrando no ERP.
 ### 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 O cliente vai ser tanto pessoas quando lojas, os mesmos vão poder estar fazendo o pedido das peças pelo site da empresa.
 Para os funcionários os mesmos vão ter funções e telas especificas no sistema, como por exemplo uma tela para conferir o estoque, tela para faturamento do pedido, tela para emissão da nota fiscal, etc...
@@ -43,7 +45,7 @@ Para os funcionários os mesmos vão ter funções e telas especificas no sistem
 ### 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 Web: A WEB será utilizada apenas pelos usuários onde os mesmos irão poder consultar os itens em estoque e fazer os pedidos.<br>
-Funcionários: Os mesmos terão um ERP com telas especificas para cada função e processo necessário. As mesmas serão feitas utilizando Delphi 11.
+Funcionário/os: Os mesmos terão um ERP com telas especificas para cada função e processo necessário.
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
 ------------------------------------------------------------------------------
 ### 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
@@ -122,16 +124,99 @@ Referência (as funções básicas): R1.1, R1.2, R1.3, R1.4, R1.5, R1.6
 ## 2.4 Objetos/Classes
 ------------------------------------------------------------------------------
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
-------------------------------------------------------------------------------
-### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)
-------------------------------------------------------------------------------
-### 2.4.3 Contratos (das Operações do DSS)
-------------------------------------------------------------------------------
-### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)
-------------------------------------------------------------------------------
-## 3 Análise de UCP
-------------------------------------------------------------------------------
-## Referências:
-## IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
-## IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering
+<table style="border-collapse: collapse; width: 100%; color: #000080;">
+<tr>
+<td style"width: 10%; border: 2px solid black; align=left">
+<img src=https://github.com/YgorKapp/EngSoft/blob/main/diagrama%20de%20classes.png?raw=true>
+</td>
+</tr>
+<tr>
+<td style"width: 25%; border: 2px solid black; align=right">
+@startuml<br>
+!theme plain<br>
+skin rose<br>
+title Diagrama de Classes<br>
+<br>
+skinparam componentStyle uml2<br>
+<br>
+class Clientes{<br>
+  int id<br>
+  String nome<br>
+  String endereço<br>
+  int CEP<br>
+  ..private..<br>
+  int CPF/CNPJ<br>
+  String e-mail<br>
+  int telefône<br>
+  -- crypted --<br>
+  String password<br>
+  ==<br>
+  realizarCadastro()<br>
+  consultarProduto()<br>
+  criarPedido()<br>
+  pagarPedido()<br>
+}<br>
+<br>
+class Funcionários{<br>
+  String nome<br>
+  Int id<br>
+  String cargo<br>
+  String privilégios<br>
+  ..private..<br>
+  int CPF<br>
+  -- crypted --<br>
+  String password<br>
+  ==<br>
+  ajustarEstoque()<br>
+  conferirPedidos()<br>
+  emitirNF()<br>
+  gerarEtiquetas()<br>
+}<br>
+<br>
+class Produtos{<br>
+  String nome<br>
+  Int id<br>
+  String tipo de Produto<br>
+  int ano<br>
+  String linha<br>
+  ==<br>
+  endereçarItem()<br>
+  cadastrarItem()<br>
+  excluirItem()<br>
+}<br>
+<br>
+class Sistema{<br>
+  Acervo<br>
+  Lista Clientes<br>
+  Lista Funcionários<br>
+  Lista Porodutos<br>
+  ==<br>
+  ajustarEstoque()<br>
+  conferirPedidos()<br>
+  emitirNF()<br>
+  gerarEtiquetas()<br>
+  endereçarItem()<br>
+  cadastrarItem()v
+  excluirItem()<br>
+}<br>
+Produtos "1..*" -left- "1" Sistema<br>
+Clientes "1..*" --- "1" Sistema<br>
+Funcionários "1..*" -- "1" Sistema<br>
+Clientes "1" --- "1..*" Produtos<br>
+Funcionários "1..*" --- "1..*" Produtos<br>
+@enduml<br>
+</td>
+</tr>
+</table>
+### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)<br>
+------------------------------------------------------------------------------<br>
+### 2.4.3 Contratos (das Operações do DSS)<br>
+------------------------------------------------------------------------------<br>
+### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)<br>
+------------------------------------------------------------------------------<br>
+## 3 Análise de UCP<br>
+------------------------------------------------------------------------------<br>
+## Referências:<br>
+## IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.<br>
+## IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering<br>
 
