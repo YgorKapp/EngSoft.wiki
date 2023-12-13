@@ -215,15 +215,14 @@ Funcionários "1..*" --- "1..*" Produtos<br>
 ### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)<br>
 ------------------------------------------------------------------------------<br>
 ## 3 Análise de UCP<br>
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f0f658f2-9f46-47d4-9319-ec32b3d2d6e8)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/dadc8617-73a7-48a6-9d67-1165b8d4f784)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/e228dbd0-7d88-4b0a-9ffe-ce7e2c6f8209)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/20598089-bdd8-4529-9035-fc174551af09)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f12af921-4b32-443c-8eb2-930fb552907f)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7d6cf78c-f0bb-4b58-a0c3-365de95883b5)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/a50be2e6-f5bb-44e5-b660-a893d773861b)
-![image](https://github.com/YgorKapp/EngSoft/assets/147007735/3ccefaa1-ca74-4344-9267-5c62f2e8350a)
-
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/ea3d227f-a487-4895-b4a2-b73448261be3><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/456eeb01-7d58-4b26-bc33-e3b17124f7df><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/757ccc80-03a1-49d4-a4c9-69c9d298a163><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/b8bdbcb8-6ea8-4cd8-894c-ceee9efb72fc><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/ee663337-2aac-4e50-bf77-0afb728fc894><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/c52d223c-3353-45ed-b817-ac0a81942488><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/bc90c1af-f7cf-4dbf-8b66-8e12517a8b96><br>
+<img src=https://github.com/YgorKapp/EngSoft/assets/147007735/9f76dfa7-fe4d-4c3b-93b9-548c12c149cd><br>
 ------------------------------------------------------------------------------<br>
 ## Referências:<br>
 ## IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.<br>
