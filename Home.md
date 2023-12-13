@@ -215,6 +215,15 @@ Funcionários "1..*" --- "1..*" Produtos<br>
 ### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)<br>
 ------------------------------------------------------------------------------<br>
 ## 3 Análise de UCP<br>
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f0f658f2-9f46-47d4-9319-ec32b3d2d6e8)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/dadc8617-73a7-48a6-9d67-1165b8d4f784)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/e228dbd0-7d88-4b0a-9ffe-ce7e2c6f8209)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/20598089-bdd8-4529-9035-fc174551af09)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/f12af921-4b32-443c-8eb2-930fb552907f)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/7d6cf78c-f0bb-4b58-a0c3-365de95883b5)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/a50be2e6-f5bb-44e5-b660-a893d773861b)
+![image](https://github.com/YgorKapp/EngSoft/assets/147007735/3ccefaa1-ca74-4344-9267-5c62f2e8350a)
+
 ------------------------------------------------------------------------------<br>
 ## Referências:<br>
 ## IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.<br>
